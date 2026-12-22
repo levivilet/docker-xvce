@@ -10,7 +10,7 @@ sleep 1
 
 # Start VNC server
 echo "[$(date)] Starting VNC server..." | tee -a /tmp/vnc.log
-vncserver :1 -geometry 1920x1080 -depth 24 -localhost no -rfbport 5901 -SecurityTypes None 2>&1 | tee -a /tmp/vnc.log
+vncserver :1 -geometry 1920x1080 -depth 24 -localhost yes -rfbport 5901 -SecurityTypes None 2>&1 | tee -a /tmp/vnc.log
 
 # Wait for VNC to be ready
 sleep 2
